@@ -2,7 +2,7 @@
 
 [Project README](https://github.com/tree-jhk/final-project-level3-recsys-12/blob/main/README.md) · [Complete navigation](https://github.com/tree-jhk/final-project-level3-recsys-12/wiki/Navigation)
 
-English edition of **Team RAYN's 2023 project documentation**. All original figures are retained, including Korean screenshots. Pages describe the historical project, not an active service. Source-page links preserve attribution; original team documentation remains unchanged.
+English edition of **Team RAYN's 2023 project documentation**. All original figures are retained, including Korean screenshots; English captions explain Korean labels and essential figure details where needed. Pages describe the historical project, not an active service. Source-page links preserve attribution; original team documentation remains unchanged.
 
 ## Project
 
